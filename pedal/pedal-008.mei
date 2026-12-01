@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title>Continuous pedal bounces in line and pedline styles</title>
+         </titleStmt>
+         <pubStmt>
+            <date isodate="2026-11-26">2026-11-26</date>
+            <pubPlace>
+               <ref target="https://github.com/rism-digital/verovio/issues/3993" />
+            </pubPlace>
+         </pubStmt>
+         <seriesStmt>
+            <title>Verovio test suite</title>
+         </seriesStmt>
+         <notesStmt>
+            <annot>Pedal dir="bounce" renders continuous inverted-V notches across beats, tight rhythmic values, and system breaks (excerpt after Chopin, Prelude Op. 28 No. 20, 1839, public domain).</annot>
+         </notesStmt>
+      </fileDesc>
+      <encodingDesc>
+         <appInfo>
+            <application version="6.5.0" label="2">
+               <name>Verovio</name>
+            </application>
+         </appInfo>
+      </encodingDesc>
+      <extMeta><![CDATA[{ "breaks": "encoded" }]]></extMeta>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef key.sig="3f">
+                  <meterSig count="4" sym="common" unit="4" />
+                  <staffGrp bar.thru="true">
+                     <grpSym symbol="brace" />
+                     <staffDef n="1" lines="5">
+                        <clef shape="G" line="2" />
+                     </staffDef>
+                     <staffDef n="2" lines="5">
+                        <clef shape="F" line="4" />
+                     </staffDef>
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure n="1">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note oct="4" pname="e">
+                                 <accid accid.ges="f" />
+                              </note>
+                              <note oct="4" pname="g" />
+                              <note oct="5" pname="c" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="4" pname="f" />
+                              <note oct="4" pname="a">
+                                 <accid accid.ges="f" />
+                              </note>
+                              <note oct="5" pname="c" />
+                           </chord>
+                           <beam>
+                              <chord dots="1" dur="8">
+                                 <note oct="4" pname="d" />
+                                 <note oct="4" pname="f" />
+                                 <note oct="4" pname="g" />
+                              </chord>
+                              <note dur="16" oct="4" pname="f" />
+                           </beam>
+                           <chord dur="4">
+                              <note oct="4" pname="c" />
+                              <note oct="4" pname="e">
+                                 <accid accid.ges="f" />
+                              </note>
+                              <note oct="4" pname="g" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <chord xml:id="b1_1" dur="4">
+                              <note oct="2" pname="c" />
+                              <note oct="3" pname="c" />
+                           </chord>
+                           <chord xml:id="b1_2" dur="4">
+                              <note oct="1" pname="a">
+                                 <accid accid.ges="f" />
+                              </note>
+                              <note oct="2" pname="a">
+                                 <accid accid.ges="f" />
+                              </note>
+                           </chord>
+                           <chord xml:id="b1_3" dur="4">
+                              <note oct="1" pname="g" />
+                              <note oct="2" pname="g" />
+                           </chord>
+                           <chord xml:id="b1_4" dur="4">
+                              <note oct="2" pname="c" />
+                              <note oct="3" pname="c" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <pedal staff="2" startid="#b1_1" dir="down" form="pedline" />
+                     <pedal staff="2" startid="#b1_2" dir="bounce" form="pedline" />
+                     <pedal staff="2" startid="#b1_3" dir="bounce" form="pedline" />
+                     <pedal staff="2" startid="#b1_4" dir="bounce" form="pedline" />
+                  </measure>
+                  <measure n="2">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note oct="4" pname="c" />
+                              <note oct="4" pname="e">
+                                 <accid accid.ges="f" />
+                              </note>
+                              <note oct="4" pname="a">
+                                 <accid accid.ges="f" />
+                              </note>
+                           </chord>
+                           <chord dur="4">
+                              <note oct="4" pname="d">
+                                 <accid accid="f" />
+                              </note>
+                              <note oct="4" pname="f" />
+                              <note oct="4" pname="a">
+                                 <accid accid.ges="f" />
+                              </note>
+                           </chord>
+                           <beam>
+                              <chord xml:id="c2_3a" dots="1" dur="8">
+                                 <note oct="3" pname="b">
+                                    <accid accid.ges="f" />
+                                 </note>
+                                 <note oct="4" pname="e">
+                                    <accid accid.ges="f" />
+                                 </note>
+                                 <note oct="4" pname="g" />
+                              </chord>
+                              <note xml:id="c2_3b" dur="16" oct="4" pname="f" />
+                           </beam>
+                           <chord xml:id="c2_4" dur="4">
+                              <note oct="3" pname="a">
+                                 <accid accid.ges="f" />
+                              </note>
+                              <note oct="4" pname="c" />
+                              <note oct="4" pname="e">
+                                 <accid accid.ges="f" />
+                              </note>
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <chord xml:id="b2_1" dur="4">
+                              <note oct="1" pname="a">
+                                 <accid accid.ges="f" />
+                              </note>
+                              <note oct="2" pname="a">
+                                 <accid accid.ges="f" />
+                              </note>
+                           </chord>
+                           <chord xml:id="b2_2" dur="4">
+                              <note oct="2" pname="d">
+                                 <accid accid="f" />
+                              </note>
+                              <note oct="3" pname="d">
+                                 <accid accid="f" />
+                              </note>
+                           </chord>
+                           <chord dur="4">
+                              <note oct="2" pname="e">
+                                 <accid accid.ges="f" />
+                              </note>
+                              <note oct="3" pname="e">
+                                 <accid accid.ges="f" />
+                              </note>
+                           </chord>
+                           <chord dur="4">
+                              <note oct="1" pname="a">
+                                 <accid accid.ges="f" />
+                              </note>
+                              <note oct="2" pname="a">
+                                 <accid accid.ges="f" />
+                              </note>
+                           </chord>
+                        </layer>
+                     </staff>
+                     <pedal staff="2" startid="#b2_1" dir="bounce" form="pedline" />
+                     <pedal staff="2" startid="#b2_2" dir="bounce" form="pedline" />
+                     <pedal staff="2" startid="#c2_3a" dir="bounce" form="pedline" />
+                     <pedal staff="2" startid="#c2_3b" dir="bounce" form="pedline" />
+                     <pedal staff="2" startid="#c2_4" dir="bounce" form="pedline" />
+                  </measure>
+                  <sb />
+                  <measure right="end" n="3">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note oct="4" pname="d" />
+                              <note oct="4" pname="a">
+                                 <accid accid="n" />
+                              </note>
+                              <note oct="5" pname="c" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="4" pname="d" />
+                              <note oct="4" pname="g" />
+                              <note oct="4" pname="b">
+                                 <accid accid="n" />
+                              </note>
+                           </chord>
+                           <chord dur="2">
+                              <note oct="4" pname="e">
+                                 <accid accid.ges="f" />
+                              </note>
+                              <note oct="4" pname="g" />
+                              <note oct="5" pname="c" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <chord xml:id="b3_1" dur="4">
+                              <note oct="2" pname="d" />
+                              <note oct="3" pname="d" />
+                           </chord>
+                           <chord xml:id="b3_2" dur="4">
+                              <note oct="1" pname="g" />
+                              <note oct="2" pname="g" />
+                           </chord>
+                           <chord xml:id="b3_3" dur="2">
+                              <note oct="2" pname="c" />
+                              <note oct="3" pname="c" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <pedal staff="2" startid="#b3_1" dir="bounce" form="pedline" />
+                     <pedal staff="2" startid="#b3_2" dir="up" form="pedline" />
+                     <pedal staff="2" startid="#b3_3" dir="down" form="line" />
+                     <pedal staff="2" tstamp="4.8" dir="up" form="line" />
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
