@@ -32,7 +32,7 @@
       <body>
          <mdiv>
             <score>
-               <scoreDef key.sig="5f">
+               <scoreDef keysig="5f">
                   <meterSig count="9" unit="8" />
                   <staffGrp bar.thru="true">
                      <grpSym symbol="brace" />
