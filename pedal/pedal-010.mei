@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title>Pedal line rendering with @lform and @lwidth</title>
+         </titleStmt>
+         <pubStmt>
+            <date isodate="2026-11-26">2026-11-26</date>
+            <pubPlace>
+               <ref target="https://github.com/rism-digital/verovio/issues/4611" />
+            </pubPlace>
+         </pubStmt>
+         <seriesStmt>
+            <title>Verovio test suite</title>
+         </seriesStmt>
+         <notesStmt>
+            <annot>Pedal lines support @lform (wavy, dashed, dotted) and @lwidth while keeping end hooks and bounce notches solid (excerpt after Debussy, Clair de lune, 1905, public domain).</annot>
+         </notesStmt>
+      </fileDesc>
+      <encodingDesc>
+         <appInfo>
+            <application version="6.5.0" label="2">
+               <name>Verovio</name>
+            </application>
+         </appInfo>
+      </encodingDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef>
+                  <keySig sig="5f" />
+                  <meterSig count="9" unit="8" />
+                  <staffGrp bar.thru="true">
+                     <grpSym symbol="brace" />
+                     <staffDef n="1" lines="5">
+                        <clef shape="G" line="2" />
+                     </staffDef>
+                     <staffDef n="2" lines="5">
+                        <clef shape="F" line="4" />
+                     </staffDef>
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure n="1">
+                     <staff n="1">
+                        <layer n="1">
+                           <rest dur="8" />
+                           <beam>
+                              <chord dur="8">
+                                 <note oct="5" pname="f" />
+                                 <note oct="5" pname="a">
+                                    <accid accid.ges="f" />
+                                 </note>
+                              </chord>
+                              <chord dur="8">
+                                 <note oct="5" pname="d">
+                                    <accid accid.ges="f" />
+                                 </note>
+                                 <note oct="5" pname="f" />
+                              </chord>
+                           </beam>
+                           <chord dots="1" dur="2">
+                              <note oct="5" pname="d">
+                                 <accid accid.ges="f" />
+                              </note>
+                              <note oct="5" pname="f" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <chord dots="1" dur="2">
+                              <note oct="3" pname="f" />
+                              <note oct="3" pname="a">
+                                 <accid accid.ges="f" />
+                              </note>
+                           </chord>
+                           <chord dots="1" dur="4">
+                              <note oct="3" pname="g">
+                                 <accid accid.ges="f" />
+                              </note>
+                              <note oct="3" pname="a">
+                                 <accid accid.ges="f" />
+                              </note>
+                           </chord>
+                        </layer>
+                     </staff>
+                     <pedal staff="2" tstamp="1" dir="down" form="pedline" lform="wavy" />
+                     <pedal staff="2" tstamp="7" dir="bounce" form="pedline" lform="dotted" />
+                     <pedal staff="2" tstamp="9.5" dir="up" form="pedline" />
+                  </measure>
+                  <measure right="end" n="2">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <chord dur="8">
+                                 <note oct="5" pname="c" />
+                                 <note oct="5" pname="e">
+                                    <accid accid.ges="f" />
+                                 </note>
+                              </chord>
+                              <chord dur="8">
+                                 <note oct="5" pname="d">
+                                    <accid accid.ges="f" />
+                                 </note>
+                                 <note oct="5" pname="f" />
+                              </chord>
+                              <chord dur="8">
+                                 <note oct="5" pname="c" />
+                                 <note oct="5" pname="e">
+                                    <accid accid.ges="f" />
+                                 </note>
+                              </chord>
+                           </beam>
+                           <chord dots="1" dur="2">
+                              <note oct="4" pname="b">
+                                 <accid accid.ges="f" />
+                              </note>
+                              <note oct="5" pname="d">
+                                 <accid accid.ges="f" />
+                              </note>
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <chord dots="1" dur="4">
+                              <note oct="2" pname="g">
+                                 <accid accid.ges="f" />
+                              </note>
+                              <note oct="3" pname="g">
+                                 <accid accid.ges="f" />
+                              </note>
+                           </chord>
+                           <chord dots="1" dur="2">
+                              <note oct="2" pname="f" />
+                              <note oct="3" pname="f" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <pedal staff="2" tstamp="1" dir="down" form="line" />
+                     <pedal staff="2" tstamp="4" dir="bounce" form="line" lform="dashed" lwidth="medium" />
+                     <pedal staff="2" tstamp="9.5" dir="up" form="line" />
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
