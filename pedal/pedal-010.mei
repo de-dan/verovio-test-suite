@@ -5,19 +5,19 @@
    <meiHead>
       <fileDesc>
          <titleStmt>
-            <title>Pedal line rendering with @lform and @lwidth</title>
+            <title>Half-pedal support in symbol and stepped line styles</title>
          </titleStmt>
          <pubStmt>
             <date isodate="2026-11-26">2026-11-26</date>
             <pubPlace>
-               <ref target="https://github.com/rism-digital/verovio/issues/4611" />
+               <ref target="https://github.com/rism-digital/verovio/issues/4612" />
             </pubPlace>
          </pubStmt>
          <seriesStmt>
             <title>Verovio test suite</title>
          </seriesStmt>
          <notesStmt>
-            <annot>Pedal lines support @lform (wavy, dashed, dotted) and @lwidth while keeping end hooks and bounce notches solid (excerpt after Debussy, Clair de lune, 1905, public domain).</annot>
+            <annot>Pedal dir="half" renders SMuFL U+E656 in symbol mode and stepped half-depth transitions in line/pedline modes (excerpt after Debussy, La cathédrale engloutie, 1910, public domain).</annot>
          </notesStmt>
       </fileDesc>
       <encodingDesc>
@@ -33,8 +33,7 @@
          <mdiv>
             <score>
                <scoreDef>
-                  <keySig sig="5f" />
-                  <meterSig count="9" unit="8" />
+                  <meterSig count="6" unit="4" />
                   <staffGrp bar.thru="true">
                      <grpSym symbol="brace" />
                      <staffDef n="1" lines="5">
@@ -49,103 +48,87 @@
                   <measure n="1">
                      <staff n="1">
                         <layer n="1">
-                           <rest dur="8" />
-                           <beam>
-                              <chord dur="8">
-                                 <note oct="5" pname="f" />
-                                 <note oct="5" pname="a">
-                                    <accid accid.ges="f" />
-                                 </note>
-                              </chord>
-                              <chord dur="8">
-                                 <note oct="5" pname="d">
-                                    <accid accid.ges="f" />
-                                 </note>
-                                 <note oct="5" pname="f" />
-                              </chord>
-                           </beam>
-                           <chord dots="1" dur="2">
-                              <note oct="5" pname="d">
-                                 <accid accid.ges="f" />
-                              </note>
-                              <note oct="5" pname="f" />
+                           <chord dur="2">
+                              <note oct="4" pname="g" />
+                              <note oct="5" pname="d" />
+                              <note oct="5" pname="g" />
+                           </chord>
+                           <chord dur="2">
+                              <note oct="4" pname="a" />
+                              <note oct="5" pname="e" />
+                              <note oct="5" pname="a" />
+                           </chord>
+                           <chord dur="2">
+                              <note oct="4" pname="b" />
+                              <note oct="5" pname="e" />
+                              <note oct="5" pname="b" />
                            </chord>
                         </layer>
                      </staff>
                      <staff n="2">
                         <layer n="1">
-                           <chord dots="1" dur="2">
-                              <note oct="3" pname="f" />
-                              <note oct="3" pname="a">
-                                 <accid accid.ges="f" />
-                              </note>
-                           </chord>
-                           <chord dots="1" dur="4">
-                              <note oct="3" pname="g">
-                                 <accid accid.ges="f" />
-                              </note>
-                              <note oct="3" pname="a">
-                                 <accid accid.ges="f" />
-                              </note>
+                           <chord dots="1" dur="1">
+                              <note oct="1" pname="g" />
+                              <note oct="2" pname="d" />
+                              <note oct="2" pname="g" />
                            </chord>
                         </layer>
                      </staff>
-                     <pedal staff="2" tstamp="1" dir="down" form="pedline" lform="wavy" />
-                     <pedal staff="2" tstamp="7" dir="bounce" form="pedline" lform="dotted" />
-                     <pedal staff="2" tstamp="9.5" dir="up" form="pedline" />
+                     <pedal staff="2" tstamp="1" dir="down" vgrp="100" />
+                     <pedal staff="2" tstamp="3" dir="half" vgrp="100" />
+                     <pedal staff="2" tstamp="6.5" dir="up" vgrp="100" />
                   </measure>
                   <measure right="end" n="2">
                      <staff n="1">
                         <layer n="1">
-                           <beam>
-                              <chord dur="8">
-                                 <note oct="5" pname="c" />
-                                 <note oct="5" pname="e">
-                                    <accid accid.ges="f" />
-                                 </note>
-                              </chord>
-                              <chord dur="8">
-                                 <note oct="5" pname="d">
-                                    <accid accid.ges="f" />
-                                 </note>
-                                 <note oct="5" pname="f" />
-                              </chord>
-                              <chord dur="8">
-                                 <note oct="5" pname="c" />
-                                 <note oct="5" pname="e">
-                                    <accid accid.ges="f" />
-                                 </note>
-                              </chord>
-                           </beam>
-                           <chord dots="1" dur="2">
-                              <note oct="4" pname="b">
-                                 <accid accid.ges="f" />
-                              </note>
-                              <note oct="5" pname="d">
-                                 <accid accid.ges="f" />
-                              </note>
+                           <chord dur="4">
+                              <note oct="5" pname="d" />
+                              <note oct="5" pname="a" />
+                              <note oct="6" pname="d" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="g" />
+                              <note oct="6" pname="c" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="4" pname="b" />
+                              <note oct="5" pname="e" />
+                              <note oct="5" pname="b" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="4" pname="a" />
+                              <note oct="5" pname="e" />
+                              <note oct="5" pname="a" />
+                           </chord>
+                           <chord dur="2">
+                              <note oct="4" pname="g" />
+                              <note oct="5" pname="d" />
+                              <note oct="5" pname="g" />
                            </chord>
                         </layer>
                      </staff>
                      <staff n="2">
                         <layer n="1">
-                           <chord dots="1" dur="4">
-                              <note oct="2" pname="g">
-                                 <accid accid.ges="f" />
-                              </note>
-                              <note oct="3" pname="g">
-                                 <accid accid.ges="f" />
-                              </note>
+                           <chord dots="1" dur="2">
+                              <note oct="1" pname="c" />
+                              <note oct="1" pname="g" />
+                              <note oct="2" pname="c" />
                            </chord>
                            <chord dots="1" dur="2">
-                              <note oct="2" pname="f" />
-                              <note oct="3" pname="f" />
+                              <note oct="1" pname="g" />
+                              <note oct="2" pname="d" />
+                              <note oct="2" pname="g" />
                            </chord>
                         </layer>
                      </staff>
-                     <pedal staff="2" tstamp="1" dir="down" form="line" />
-                     <pedal staff="2" tstamp="4" dir="bounce" form="line" lform="dashed" lwidth="medium" />
-                     <pedal staff="2" tstamp="9.5" dir="up" form="line" />
+                     <pedal staff="2" tstamp="1" dir="down" form="pedline" />
+                     <pedal staff="2" tstamp="2" dir="half" form="pedline" />
+                     <pedal staff="2" tstamp="3" dir="half" form="pedline" />
+                     <pedal staff="2" tstamp="3.5" dir="down" form="pedline" />
+                     <pedal staff="2" tstamp="4" dir="bounce" form="pedline" />
+                     <pedal staff="2" tstamp="5" dir="half" form="pedline" />
+                     <pedal staff="2" tstamp="6.5" dir="up" form="pedline" />
                   </measure>
                </section>
             </score>
