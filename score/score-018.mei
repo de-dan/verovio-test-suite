@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title>Room for the clef and key signature at the start of each system</title>
+            <respStmt>
+               <persName role="encoder">Ed Wei</persName>
+            </respStmt>
+         </titleStmt>
+         <pubStmt>
+            <date isodate="2026-12-08" type="encoding-date">2026-12-08</date>
+            <pubPlace>
+               <ref target="https://github.com/rism-digital/verovio/pull/4655" />
+            </pubPlace>
+         </pubStmt>
+         <seriesStmt>
+            <title>Verovio test suite</title>
+         </seriesStmt>
+         <notesStmt>
+            <annot>Three systems with encoded breaks, each starting with a clef and a key signature. The second and third systems hold one measure more than the first, and their clef and key signature are not part of a measure. Their notes are expected to be spaced for the room that is left after the clef and key signature, so the systems are not compressed in justification.</annot>
+         </notesStmt>
+      </fileDesc>
+      <encodingDesc>
+         <appInfo>
+            <application version="6.5.0-dev" label="0">
+               <name>Verovio</name>
+            </application>
+         </appInfo>
+      </encodingDesc>
+      <extMeta><![CDATA[ { "pageWidth": 1200, "breaks": "smart" }]]></extMeta>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef>
+                  <staffGrp>
+                     <staffDef n="1" lines="5">
+                        <clef shape="G" line="2" />
+                        <keySig sig="4s" />
+                        <meterSig count="2" unit="4" />
+                     </staffDef>
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <pb />
+                  <measure n="1">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="8" oct="5" pname="d" />
+                           <note dur="8" oct="5" pname="e" />
+                           <note dur="8" oct="5" pname="f" />
+                           <note dur="8" oct="5" pname="g" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="2">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="8" oct="5" pname="e" />
+                           <note dur="8" oct="5" pname="f" />
+                           <note dur="8" oct="5" pname="g" />
+                           <note dur="8" oct="5" pname="a" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="3">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="8" oct="5" pname="f" />
+                           <note dur="8" oct="5" pname="g" />
+                           <note dur="8" oct="5" pname="a" />
+                           <note dur="8" oct="5" pname="b" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="4">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="8" oct="5" pname="g" />
+                           <note dur="8" oct="5" pname="a" />
+                           <note dur="8" oct="5" pname="b" />
+                           <note dur="8" oct="5" pname="c" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <sb />
+                  <measure n="5">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="8" oct="5" pname="a" />
+                           <note dur="8" oct="5" pname="b" />
+                           <note dur="8" oct="5" pname="c" />
+                           <note dur="8" oct="5" pname="d" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="6">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="8" oct="5" pname="b" />
+                           <note dur="8" oct="5" pname="c" />
+                           <note dur="8" oct="5" pname="d" />
+                           <note dur="8" oct="5" pname="e" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="7">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="8" oct="5" pname="c" />
+                           <note dur="8" oct="5" pname="d" />
+                           <note dur="8" oct="5" pname="e" />
+                           <note dur="8" oct="5" pname="f" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="8">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="8" oct="5" pname="d" />
+                           <note dur="8" oct="5" pname="e" />
+                           <note dur="8" oct="5" pname="f" />
+                           <note dur="8" oct="5" pname="g" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="9">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="8" oct="5" pname="e" />
+                           <note dur="8" oct="5" pname="f" />
+                           <note dur="8" oct="5" pname="g" />
+                           <note dur="8" oct="5" pname="a" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <sb />
+                  <measure n="10">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="8" oct="5" pname="f" />
+                           <note dur="8" oct="5" pname="g" />
+                           <note dur="8" oct="5" pname="a" />
+                           <note dur="8" oct="5" pname="b" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="11">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="8" oct="5" pname="g" />
+                           <note dur="8" oct="5" pname="a" />
+                           <note dur="8" oct="5" pname="b" />
+                           <note dur="8" oct="5" pname="c" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="12">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="8" oct="5" pname="a" />
+                           <note dur="8" oct="5" pname="b" />
+                           <note dur="8" oct="5" pname="c" />
+                           <note dur="8" oct="5" pname="d" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="13">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="8" oct="5" pname="b" />
+                           <note dur="8" oct="5" pname="c" />
+                           <note dur="8" oct="5" pname="d" />
+                           <note dur="8" oct="5" pname="e" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="14">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="8" oct="5" pname="c" />
+                           <note dur="8" oct="5" pname="d" />
+                           <note dur="8" oct="5" pname="e" />
+                           <note dur="8" oct="5" pname="f" />
+                        </layer>
+                     </staff>
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
