@@ -33,7 +33,7 @@
    <music>
       <facsimile type="transcription">
          <surface xml:id="m-eae3225d-d599-4df8-af5a-0bb0774d9e9e" lrx="7758" lry="9853">
-            <zone xml:id="m-de8ed511-9d2d-4ad9-bf6c-c94a63ad6c69" lrx="5263" lry="2404" rotate="-1.282575" ulx="2454" uly="2044" />
+            <zone xml:id="m-de8ed511-9d2d-4ad9-bf6c-c94a63ad6c69" lrx="5263" lry="2404" rotate="-1.282575011253357" ulx="2454" uly="2044" />
             <zone xml:id="m-912f3d37-354a-43f9-80bb-8203bd61dba1" lrx="3180" lry="2679" ulx="2871" uly="2408" />
             <zone xml:id="m-0306c35f-6624-477a-8f15-f2995401695a" lrx="3085" lry="2341" ulx="3015" uly="2292" />
             <zone xml:id="m-ac980099-5dbf-40df-acbe-4a7bdffac16a" lrx="3694" lry="2671" ulx="3173" uly="2402" />
@@ -47,7 +47,7 @@
             <zone xml:id="m-a6f9a260-7dd0-4c36-877f-e16cbdbd79ed" lrx="4329" lry="2215" ulx="4259" uly="2166" />
             <zone xml:id="m-0c7ac3ee-e1c6-4dbd-82b4-6f2358b13aba" lrx="5118" lry="2197" ulx="5048" uly="2148" />
             <zone xml:id="m-803f761d-ff8d-43ec-b217-e98173903ed1" lrx="5262" lry="2194" ulx="5192" uly="2145" />
-            <zone xml:id="m-69ee7af4-e831-41fd-9d22-c2e0433e0847" lrx="5315" lry="3018" rotate="-0.937391" ulx="2430" uly="2674" />
+            <zone xml:id="m-69ee7af4-e831-41fd-9d22-c2e0433e0847" lrx="5315" lry="3018" rotate="-0.9373909831047058" ulx="2430" uly="2674" />
             <zone xml:id="m-aff3ee63-a2f0-4506-ad7f-4d25420c8a5a" lrx="2621" lry="2866" ulx="2552" uly="2818" />
             <zone xml:id="m-a3d4d145-3f17-494e-b237-04b89e24d371" lrx="3085" lry="3279" ulx="2678" uly="3017" />
             <zone xml:id="m-a5fa5356-aec9-4231-a721-23a34dca406b" lrx="2882" lry="2909" ulx="2813" uly="2861" />
@@ -68,7 +68,7 @@
             <zone xml:id="m-71e6e065-a7e1-438d-8c23-85214d3f714a" lrx="4816" lry="2878" ulx="4747" uly="2830" />
             <zone xml:id="m-c55e3760-dbef-4728-a99f-579850487186" lrx="5103" lry="2825" ulx="5034" uly="2777" />
             <zone xml:id="m-6667484e-c585-4e5a-982d-7809f764c9d9" lrx="5152" lry="2872" ulx="5083" uly="2824" />
-            <zone xml:id="m-82daa876-92f5-4b4a-862d-8959127a63e9" lrx="5275" lry="3616" rotate="-0.669411" ulx="1194" uly="3266" />
+            <zone xml:id="m-82daa876-92f5-4b4a-862d-8959127a63e9" lrx="5275" lry="3616" rotate="-0.6694110035896301" ulx="1194" uly="3266" />
             <zone xml:id="m-545d0f3d-778b-4f5e-b840-64f5e732fbf3" lrx="1402" lry="3559" ulx="1332" uly="3510" />
             <zone xml:id="m-b8acf9f1-1650-49d4-825c-9cb40e9590d7" lrx="1454" lry="3509" ulx="1384" uly="3460" />
             <zone xml:id="m-375dc407-8342-4a62-8b20-0ecc21b1de07" lrx="2040" lry="3698" ulx="1970" uly="3649" />
@@ -103,7 +103,7 @@
             <zone xml:id="m-687a6b8d-213b-4ae4-8d9f-dbc1e095af21" lrx="2749" lry="4219" ulx="2679" uly="4170" />
             <zone lrx="3752" lry="4457" ulx="3275" uly="4196" />
             <zone xml:id="m-eb536bd0-5f19-475d-829c-070bffb8ee69" lrx="3662" lry="4023" ulx="3592" uly="3974" />
-            <zone xml:id="m-bd6dbd3e-46ec-4244-bfb9-b22aae69116d" lrx="5276" lry="4791" rotate="-0.180727" ulx="1191" uly="4482" />
+            <zone xml:id="m-bd6dbd3e-46ec-4244-bfb9-b22aae69116d" lrx="5276" lry="4791" rotate="-0.1807270050048828" ulx="1191" uly="4482" />
             <zone xml:id="m-f60fa43c-d9e1-48e8-acc6-e89ab9d4bb9f" lrx="1467" lry="5055" ulx="1223" uly="4796" />
             <zone xml:id="m-92a09273-003f-4126-b890-91a5fe7e0e8b" lrx="1378" lry="4640" ulx="1309" uly="4592" />
             <zone xml:id="m-b9ccf243-ba56-456c-866a-b2e944e11557" lrx="1384" lry="4544" ulx="1315" uly="4496" />
@@ -375,7 +375,9 @@
             <score>
                <scoreDef>
                   <staffGrp>
-                     <staffDef n="1" notationtype="neume" lines="4" clef.shape="C" clef.line="3" />
+                     <staffDef n="1" notationtype="neume" lines="4">
+                        <clef shape="C" line="3" />
+                     </staffDef>
                   </staffGrp>
                </scoreDef>
                <section>
