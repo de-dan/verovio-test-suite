@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title>Invisible staves in whole systems</title>
+         </titleStmt>
+         <pubStmt>
+            <date isodate="2026-12-10">2026-12-10</date>
+         </pubStmt>
+         <seriesStmt>
+            <title>Verovio test suite</title>
+         </seriesStmt>
+         <notesStmt>
+            <annot>With scoreDef@optimize, a staff with @visible="false" in every measure of a system is removed from that system, with its label and its control events, also in the first and last system. A system in which the staff is visible in one measure keeps it.</annot>
+         </notesStmt>
+      </fileDesc>
+      <encodingDesc>
+         <appInfo>
+            <application version="6.5.0-dev" label="0">
+               <name>Verovio</name>
+            </application>
+         </appInfo>
+      </encodingDesc>
+      <extMeta><![CDATA[ { "breaks": "encoded" }]]></extMeta>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef optimize="true" meter.count="4" meter.unit="4" key.sig="0">
+                  <staffGrp>
+                     <staffDef n="1" lines="5">
+                        <label>Voice</label>
+                        <clef shape="G" line="2" />
+                     </staffDef>
+                     <staffGrp symbol="brace" bar.thru="true">
+                        <label>Piano</label>
+                        <staffDef n="2" lines="5">
+                           <clef shape="G" line="2" />
+                        </staffDef>
+                        <staffDef n="3" lines="5">
+                           <clef shape="F" line="4" />
+                        </staffDef>
+                     </staffGrp>
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                           <measure n="1">
+                              <staff n="1" visible="false">
+                                 <layer n="1">
+                                    <note xml:id="v1a" pname="g" oct="4" dur="4" />
+                                    <note pname="a" oct="4" dur="4" />
+                                    <note xml:id="v1c" pname="b" oct="4" dur="2" />
+                                 </layer>
+                              </staff>
+                              <staff n="2">
+                                 <layer n="1">
+                                    <note pname="e" oct="5" dur="4" />
+                                    <note pname="d" oct="5" dur="4" />
+                                    <note pname="c" oct="5" dur="2" />
+                                 </layer>
+                              </staff>
+                              <staff n="3">
+                                 <layer n="1">
+                                    <note pname="c" oct="3" dur="1" />
+                                 </layer>
+                              </staff>
+                              <dynam staff="1" tstamp="1">p</dynam>
+                           </measure>
+                           <measure n="2">
+                              <staff n="1" visible="false">
+                                 <layer n="1">
+                                    <note xml:id="v2a" pname="g" oct="4" dur="4" />
+                                    <note pname="a" oct="4" dur="4" />
+                                    <note xml:id="v2c" pname="b" oct="4" dur="2" />
+                                 </layer>
+                              </staff>
+                              <staff n="2">
+                                 <layer n="1">
+                                    <note pname="e" oct="5" dur="4" />
+                                    <note pname="d" oct="5" dur="4" />
+                                    <note pname="c" oct="5" dur="2" />
+                                 </layer>
+                              </staff>
+                              <staff n="3">
+                                 <layer n="1">
+                                    <note pname="c" oct="3" dur="1" />
+                                 </layer>
+                              </staff>
+                           </measure>
+                           <sb />
+                           <measure n="3">
+                              <staff n="1" visible="false">
+                                 <layer n="1">
+                                    <note xml:id="v3a" pname="g" oct="4" dur="4" />
+                                    <note pname="a" oct="4" dur="4" />
+                                    <note xml:id="v3c" pname="b" oct="4" dur="2" />
+                                 </layer>
+                              </staff>
+                              <staff n="2">
+                                 <layer n="1">
+                                    <note pname="e" oct="5" dur="4" />
+                                    <note pname="d" oct="5" dur="4" />
+                                    <note pname="c" oct="5" dur="2" />
+                                 </layer>
+                              </staff>
+                              <staff n="3">
+                                 <layer n="1">
+                                    <note pname="c" oct="3" dur="1" />
+                                 </layer>
+                              </staff>
+                           </measure>
+                           <measure n="4">
+                              <staff n="1">
+                                 <layer n="1">
+                                    <note xml:id="v4a" pname="g" oct="4" dur="4" />
+                                    <note pname="a" oct="4" dur="4" />
+                                    <note xml:id="v4c" pname="b" oct="4" dur="2" />
+                                 </layer>
+                              </staff>
+                              <staff n="2">
+                                 <layer n="1">
+                                    <note pname="e" oct="5" dur="4" />
+                                    <note pname="d" oct="5" dur="4" />
+                                    <note pname="c" oct="5" dur="2" />
+                                 </layer>
+                              </staff>
+                              <staff n="3">
+                                 <layer n="1">
+                                    <note pname="c" oct="3" dur="1" />
+                                 </layer>
+                              </staff>
+                           </measure>
+                           <sb />
+                           <measure n="5">
+                              <staff n="1" visible="false">
+                                 <layer n="1">
+                                    <note xml:id="v5a" pname="g" oct="4" dur="4" />
+                                    <note pname="a" oct="4" dur="4" />
+                                    <note xml:id="v5c" pname="b" oct="4" dur="2" />
+                                 </layer>
+                              </staff>
+                              <staff n="2">
+                                 <layer n="1">
+                                    <note pname="e" oct="5" dur="4" />
+                                    <note pname="d" oct="5" dur="4" />
+                                    <note pname="c" oct="5" dur="2" />
+                                 </layer>
+                              </staff>
+                              <staff n="3">
+                                 <layer n="1">
+                                    <note pname="c" oct="3" dur="1" />
+                                 </layer>
+                              </staff>
+                              <slur startid="#v5a" endid="#v6c" />
+                              <dir staff="1" tstamp="1" tstamp2="1m+3" extender="true">cresc.</dir>
+                              <dynam staff="1" tstamp="3">mf</dynam>
+                           </measure>
+                           <measure n="6">
+                              <staff n="1" visible="false">
+                                 <layer n="1">
+                                    <note xml:id="v6a" pname="g" oct="4" dur="4" />
+                                    <note pname="a" oct="4" dur="4" />
+                                    <note xml:id="v6c" pname="b" oct="4" dur="2" />
+                                 </layer>
+                              </staff>
+                              <staff n="2">
+                                 <layer n="1">
+                                    <note pname="e" oct="5" dur="4" />
+                                    <note pname="d" oct="5" dur="4" />
+                                    <note pname="c" oct="5" dur="2" />
+                                 </layer>
+                              </staff>
+                              <staff n="3">
+                                 <layer n="1">
+                                    <note pname="c" oct="3" dur="1" />
+                                 </layer>
+                              </staff>
+                           </measure>
+                           <sb />
+                           <measure n="7">
+                              <staff n="1" visible="false">
+                                 <layer n="1">
+                                    <note xml:id="v7a" pname="g" oct="4" dur="4" />
+                                    <note pname="a" oct="4" dur="4" />
+                                    <note xml:id="v7c" pname="b" oct="4" dur="2" />
+                                 </layer>
+                              </staff>
+                              <staff n="2">
+                                 <layer n="1">
+                                    <note pname="e" oct="5" dur="4" />
+                                    <note pname="d" oct="5" dur="4" />
+                                    <note pname="c" oct="5" dur="2" />
+                                 </layer>
+                              </staff>
+                              <staff n="3">
+                                 <layer n="1">
+                                    <note pname="c" oct="3" dur="1" />
+                                 </layer>
+                              </staff>
+                              <tie startid="#v7c" endid="#v8a" />
+                           </measure>
+                           <measure n="8">
+                              <staff n="1" visible="false">
+                                 <layer n="1">
+                                    <note xml:id="v8a" pname="b" oct="4" dur="1" />
+                                 </layer>
+                              </staff>
+                              <staff n="2">
+                                 <layer n="1">
+                                    <note pname="e" oct="5" dur="4" />
+                                    <note pname="d" oct="5" dur="4" />
+                                    <note pname="c" oct="5" dur="2" />
+                                 </layer>
+                              </staff>
+                              <staff n="3">
+                                 <layer n="1">
+                                    <note pname="c" oct="3" dur="1" />
+                                 </layer>
+                              </staff>
+                           </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
