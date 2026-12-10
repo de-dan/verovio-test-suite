@@ -2,7 +2,7 @@
 <!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
    <work>
-      <work-title>A multi-measure rest over two parts is split at a clef change, a time change and a figured bass</work-title>
+      <work-title>A multi-measure rest over two parts is split at a clef change, a pedal, an octave shift, a time change and a figured bass; marks without staff go to the staff of the rest they precede</work-title>
    </work>
    <part-list>
       <score-part id="P1">
@@ -218,6 +218,12 @@
          <backup>
             <duration>8</duration>
          </backup>
+         <direction placement="below">
+            <direction-type>
+               <pedal type="start" line="no"/>
+            </direction-type>
+            <staff>2</staff>
+         </direction>
          <note>
             <rest measure="yes"/>
             <duration>8</duration>
@@ -258,6 +264,11 @@
          <backup>
             <duration>6</duration>
          </backup>
+         <direction placement="below">
+            <direction-type>
+               <octave-shift type="up" size="8"/>
+            </direction-type>
+         </direction>
          <note>
             <rest measure="yes"/>
             <duration>6</duration>
@@ -283,11 +294,6 @@
          </note>
       </measure>
       <measure number="8">
-         <figured-bass>
-            <figure>
-               <figure-number>6</figure-number>
-            </figure>
-         </figured-bass>
          <note>
             <rest measure="yes"/>
             <duration>6</duration>
@@ -297,6 +303,11 @@
          <backup>
             <duration>6</duration>
          </backup>
+         <figured-bass>
+            <figure>
+               <figure-number>6</figure-number>
+            </figure>
+         </figured-bass>
          <note>
             <rest measure="yes"/>
             <duration>6</duration>
@@ -347,6 +358,17 @@
             <dot/>
             <staff>2</staff>
          </note>
+         <direction>
+            <direction-type>
+               <octave-shift type="stop" size="8"/>
+            </direction-type>
+         </direction>
+         <direction placement="below">
+            <direction-type>
+               <pedal type="stop" line="no"/>
+            </direction-type>
+            <staff>2</staff>
+         </direction>
       </measure>
    </part>
 </score-partwise>

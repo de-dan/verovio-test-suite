@@ -2,7 +2,7 @@
 <!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
    <work>
-      <work-title>A rest with a fermata ends a multi-measure rest; multi-measure rests of one measure stay</work-title>
+      <work-title>A rest with a fermata ends a multi-measure rest; an octave shift ends on a multi-measure rest; a divisions change inside one does not split it; multi-measure rests of one measure stay</work-title>
    </work>
    <part-list>
       <score-part id="P1">
@@ -25,6 +25,11 @@
                <line>2</line>
             </clef>
          </attributes>
+         <direction placement="above">
+            <direction-type>
+               <octave-shift type="down" size="8"/>
+            </direction-type>
+         </direction>
          <note>
             <pitch>
                <step>G</step>
@@ -46,6 +51,11 @@
             <duration>8</duration>
             <voice>1</voice>
          </note>
+         <direction placement="above">
+            <direction-type>
+               <octave-shift type="stop" size="8"/>
+            </direction-type>
+         </direction>
       </measure>
       <measure number="3">
          <note>
@@ -72,16 +82,19 @@
          </note>
       </measure>
       <measure number="6">
+         <attributes>
+            <divisions>4</divisions>
+         </attributes>
          <note>
             <rest measure="yes"/>
-            <duration>8</duration>
+            <duration>16</duration>
             <voice>1</voice>
          </note>
       </measure>
       <measure number="7">
          <note>
             <rest measure="yes"/>
-            <duration>8</duration>
+            <duration>16</duration>
             <voice>1</voice>
          </note>
       </measure>
@@ -93,7 +106,7 @@
          </attributes>
          <note>
             <rest measure="yes"/>
-            <duration>8</duration>
+            <duration>16</duration>
             <voice>1</voice>
          </note>
       </measure>
@@ -105,7 +118,7 @@
          </attributes>
          <note>
             <rest measure="yes"/>
-            <duration>8</duration>
+            <duration>16</duration>
             <voice>1</voice>
          </note>
       </measure>
@@ -115,7 +128,7 @@
                <step>G</step>
                <octave>4</octave>
             </pitch>
-            <duration>8</duration>
+            <duration>16</duration>
             <voice>1</voice>
             <type>whole</type>
          </note>
